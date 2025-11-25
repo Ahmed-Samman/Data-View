@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Filtering Data In Data View", "Filtering Data In Data View\Filtering Data In Data View.csproj", "{48DBAE4E-3186-48C4-8B8F-CD015F3FA5DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48DBAE4E-3186-48C4-8B8F-CD015F3FA5DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48DBAE4E-3186-48C4-8B8F-CD015F3FA5DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48DBAE4E-3186-48C4-8B8F-CD015F3FA5DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48DBAE4E-3186-48C4-8B8F-CD015F3FA5DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDE15A39-9E5B-4BC5-BE18-9DF578C38A61}
+	EndGlobalSection
+EndGlobal
